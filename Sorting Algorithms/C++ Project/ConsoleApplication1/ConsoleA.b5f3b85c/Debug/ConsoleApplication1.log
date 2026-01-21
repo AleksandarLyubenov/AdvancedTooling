@@ -1,0 +1,166 @@
+﻿  Main.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\filesystem(12): warning STL4038: The contents of <filesystem> are available only with C++17 or later.
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(11,21): error C2039: 'filesystem': is not a member of 'std'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\functional(31,1):
+      see declaration of 'std'
+  
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(11,21): error C2878: 'filesystem': a namespace or class of this name does not exist
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(28,5): error C2653: 'fs': is not a class or namespace name
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(28,9): error C2065: 'path': undeclared identifier
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(28,14): error C2146: syntax error: missing ';' before identifier 'datasetDir'
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(28,14): error C2065: 'datasetDir': undeclared identifier
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(28,27): error C2653: 'fs': is not a class or namespace name
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(28,31): error C3861: 'current_path': identifier not found
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(29,5): error C2653: 'fs': is not a class or namespace name
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(29,9): error C2065: 'path': undeclared identifier
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(29,14): error C2146: syntax error: missing ';' before identifier 'logDir'
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(29,14): error C2065: 'logDir': undeclared identifier
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(29,23): error C2653: 'fs': is not a class or namespace name
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(29,27): error C3861: 'current_path': identifier not found
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(31,10): error C2653: 'fs': is not a class or namespace name
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(31,21): error C2065: 'datasetDir': undeclared identifier
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(31,14): error C3861: 'exists': identifier not found
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(32,57): error C2065: 'datasetDir': undeclared identifier
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(36,17): error C2065: 'fs': undeclared identifier
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(36,17): error C2653: 'fs': is not a class or namespace name
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(36,21): error C2065: 'directory_entry': undeclared identifier
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(36,10): error C2923: 'std::vector': 'directory_entry' is not a valid template type argument for parameter '_Ty'
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(36,21):
+      see declaration of 'directory_entry'
+  
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(36,10): error C2976: 'std::vector': too few template arguments
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(429,7):
+      see declaration of 'std::vector'
+  
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(36,38): error C2133: 'datasetFiles': unknown size
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(36,38): error C2512: 'std::vector': no appropriate default constructor available
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(429,7):
+      see declaration of 'std::vector'
+  
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(37,30): error C2653: 'fs': is not a class or namespace name
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(37,22): error C2530: 'entry': references must be initialized
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(37,22): error C3531: 'entry': a symbol whose type contains 'auto' must have an initializer
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(37,28): error C2143: syntax error: missing ';' before ':'
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(37,53): error C2065: 'datasetDir': undeclared identifier
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(37,34): error C3861: 'directory_iterator': identifier not found
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(37,64): error C2143: syntax error: missing ';' before ')'
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(39,26): error C2663: 'std::vector<_Ty,_Alloc>::push_back': no overloaded function has valid conversion for 'this' pointer
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(870,23):
+      could be 'void std::vector<_Ty,_Alloc>::push_back(_Ty &&)'
+          C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(39,26):
+          'void std::vector<_Ty,_Alloc>::push_back(_Ty &&)': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(39,13):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(39,13):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(866,23):
+      or       'void std::vector<_Ty,_Alloc>::push_back(const _Ty &)'
+          C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(39,26):
+          'void std::vector<_Ty,_Alloc>::push_back(const _Ty &)': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(39,13):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(39,13):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(39,26):
+      while trying to match the argument list '(int)'
+  
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(42,22): error C2662: 'bool std::vector<_Ty,_Alloc>::empty(void) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(42,9):
+      Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(42,9):
+      Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(1866,47):
+      see declaration of 'std::vector<_Ty,_Alloc>::empty'
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(42,22):
+      while trying to match the argument list '()'
+  
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(43,54): error C2065: 'datasetDir': undeclared identifier
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(48,41): error C2662: 'allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type std::vector<_Ty,_Alloc>::size(void) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(48,28):
+      Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(48,28):
+      Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(1871,39):
+      see declaration of 'std::vector<_Ty,_Alloc>::size'
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(48,41):
+      while trying to match the argument list '()'
+  
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(49,40): error C2678: binary '[': no operator found which takes a left-hand operand of type 'std::vector' (or there is no acceptable conversion)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(1895,40):
+      could be 'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const'
+          C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(49,40):
+          'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(49,40):
+              Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(49,40):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(1885,34):
+      or       '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept'
+          C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(49,40):
+          '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(49,40):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(49,40):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(49,40):
+      while trying to match the argument list '(std::vector, size_t)'
+  
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(52,52): error C2662: 'allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type std::vector<_Ty,_Alloc>::size(void) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(52,39):
+      Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(52,39):
+      Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(1871,39):
+      see declaration of 'std::vector<_Ty,_Alloc>::size'
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(52,52):
+      while trying to match the argument list '()'
+  
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(53,32): error C2678: binary '[': no operator found which takes a left-hand operand of type 'std::vector' (or there is no acceptable conversion)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(1895,40):
+      could be 'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const'
+          C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(53,32):
+          'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(53,32):
+              Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(53,32):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(1885,34):
+      or       '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept'
+          C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(53,32):
+          '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(53,32):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(53,32):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(53,32):
+      while trying to match the argument list '(std::vector, int)'
+  
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(54,31): error C2678: binary '[': no operator found which takes a left-hand operand of type 'std::vector' (or there is no acceptable conversion)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(1895,40):
+      could be 'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const'
+          C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(54,31):
+          'const _Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(54,31):
+              Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(54,31):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\vector(1885,34):
+      or       '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept'
+          C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(54,31):
+          '_Ty &std::vector<_Ty,_Alloc>::operator [](const allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type) noexcept': cannot convert 'this' pointer from 'std::vector' to 'std::vector<_Ty,_Alloc> &'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(54,31):
+              Reason: cannot convert from 'std::vector' to 'std::vector<_Ty,_Alloc>'
+              C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(54,31):
+              Conversion requires a second user-defined-conversion operator or constructor
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(54,31):
+      while trying to match the argument list '(std::vector, int)'
+  
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(72,29): error C2065: 'logDir': undeclared identifier
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(72,27): error C2512: 'BenchmarkRunner::BenchmarkRunner': no appropriate default constructor available
+      C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(72,27):
+      while trying to match the argument list '()'
+  
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(86,61): error C2065: 'logDir': undeclared identifier
+  MergeSort.cpp
+  QuickSort.cpp
+  Generating Code...

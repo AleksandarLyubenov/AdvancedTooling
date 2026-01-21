@@ -1,0 +1,4 @@
+1. Make sure you have Python (I used 3.13) installed.
+2. Make sure you have psutil installed (Command Prompt > pip install psutil).
+3. Open the Python Project in Command Prompt.
+4. Run: python main.py

@@ -1,0 +1,5 @@
+﻿  Main.cpp
+C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\Main.cpp(52,56): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  ConsoleApplication1.vcxproj -> C:\Users\halox\Desktop\CMGT Year 2\Term 3\Adv Tools\Sorting Algorithms\C++ Project\ConsoleApplication1\x64\Debug\ConsoleApplication1.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
